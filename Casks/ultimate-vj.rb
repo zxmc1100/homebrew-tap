@@ -1,6 +1,6 @@
 cask "ultimate-vj" do
-  version "1.0"
-  sha256 "297187ae4f0d7ae0553b51934003cb6d331aa05b35fc1786258f96f9b1bdb6df"
+  version "1.1"
+  sha256 "1aa5713d586a1a7455e3a0781a59799b4233bcb1e81fbf78031af7af4e19a237"
 
   url "https://github.com/zxmc1100/homebrew-tap/releases/download/ultimate-vj-#{version}/Ultimate-VJ-#{version}.zip"
   name "Ultimate VJ"
