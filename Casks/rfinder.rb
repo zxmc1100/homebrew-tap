@@ -1,6 +1,6 @@
 cask "rfinder" do
-  version "0.1.6"
-  sha256 "c3bbc388824c9e26faf29021c40c8ac71dc1421c4210b9681ca6b3707b97eb8c"
+  version "0.1.7"
+  sha256 "87b9e0c31da46db3f807a018b842305067aaa4c3ed5fa1433fdfa69454c6c3ce"
 
   url "https://github.com/zxmc1100/rFinder/releases/download/v#{version}/rFinder-#{version}.zip"
   name "rFinder"
@@ -21,9 +21,6 @@ cask "rfinder" do
   ]
 
   caveats <<~EOS
-    rFinder is not notarized by Apple, so macOS blocks it the first time.
-    Allow it in System Settings > Privacy & Security > Open Anyway.
-
     If you turned on "Use rFinder instead of Finder", turn it off before you
     uninstall, or run:
       #{appdir}/rFinder.app/Contents/MacOS/rFinder --restore-finder
