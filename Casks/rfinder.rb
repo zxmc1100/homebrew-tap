@@ -1,6 +1,6 @@
 cask "rfinder" do
-  version "0.1.1"
-  sha256 "9919aa4b75e3cd339a42e8899178555a437a5e33d5b4611a5d82eb0f49aced02"
+  version "0.1.2"
+  sha256 "65d60c3bd9a994347ac66206a5667ad8e5a8929a95499b6237d20575adbd9cf7"
 
   url "https://github.com/zxmc1100/rFinder/releases/download/v#{version}/rFinder-#{version}.zip"
   name "rFinder"
