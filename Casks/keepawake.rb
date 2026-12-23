@@ -1,6 +1,6 @@
 cask "keepawake" do
-  version "2.0"
-  sha256 "c45ef9a267e49cb69e2783abf4273c2ab5a886e33b43719021f445cec0f357d4"
+  version "2.1"
+  sha256 "6a9b037228196a0db932dd44b7514416af23f24d1ca9e89de7f7cf6a0aaa7628"
 
   url "https://github.com/zxmc1100/keepawake/releases/download/v#{version}/KeepAwake-#{version}.zip"
   name "KeepAwake"
